@@ -21,6 +21,7 @@ Projects are grouped by their current status and purpose. PandaMessage is my onl
 - [python-conditionals-introduction](https://github.com/DainerQM/python-conditionals-introduction)
 - [python-while-loops-introduction](https://github.com/DainerQM/bucles-while)
 - [python-for-loops-introduction](https://github.com/DainerQM/python-for-loops-introduction/tree/main)
+- [python-lists-introduction](https://github.com/DainerQM/python-lists-introduction/tree/main)
 
 ### C. Experimental Repositories
 
